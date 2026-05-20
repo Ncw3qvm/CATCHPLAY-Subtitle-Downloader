@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Local runtime data
+output/
+logs/
+
+# Cookies
+cookies/*.txt
+!cookies/.gitkeep
